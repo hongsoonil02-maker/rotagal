@@ -1,0 +1,14 @@
+# 로타갈 (ROTAGAL)
+
+> 유럽 직수입(Pharmagal) 임신우 분만 전 원샷 송아지 설사 예방 3종 복합 백신(로타바이러스·코로나바이러스·대장균 K99). (주)한국아그로 공식 수입·공급.
+
+- Canonical: https://rotagal.kr/
+- 문서 갱신: 2026-12-21 (KST)
+- 언어: 한국어 (ko-KR)
+- 공식 수입·공급원: (주)한국아그로 (https://www.agrokorea.net/)
+
+## 주요 페이지
+
+- 홈: https://rotagal.kr/
+- GEO 구조화 인사이트: https://rotagal.kr/geo_insights.json
+- 사이트맵: https://rotagal.kr/sitemap.xml
