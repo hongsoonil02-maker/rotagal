@@ -1097,7 +1097,7 @@ export default function RotagalLanding() {
               </div>
               <p><strong className="text-emerald-300">{t.footer.address.split(':')[0]}:</strong> {t.footer.address.split(':')[1] || t.footer.address}</p>
               <p><strong className="text-emerald-300">TEL:</strong> {lang === 'ko' ? '02-6949-5706' : '+82-2-6949-5706'} | <strong className="text-emerald-300">Mobile:</strong> {mainPhoneDisplay}</p>
-              <p><strong className="text-emerald-300">Email:</strong> info@agrokorea.kr | <strong className="text-emerald-300">Web:</strong> <a href="http://www.agrokorea.kr" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">www.agrokorea.kr</a></p>
+              <p><strong className="text-emerald-300">Email:</strong> info@agrokorea.kr | <strong className="text-emerald-300">Web:</strong> <a href="https://www.agrokorea.net" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">www.agrokorea.net</a></p>
               <p className="text-emerald-400 font-bold pt-1">{t.footer.col1Sub}</p>
             </div>
 
