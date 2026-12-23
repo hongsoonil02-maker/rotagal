@@ -190,7 +190,7 @@ def create_png_banner():
     draw_rounded_rect(draw, (qr_x - 20, qr_y - 20, qr_x + qr_size + 20, qr_y + qr_size + 80), 20, fill=WHITE, outline=EMERALD, width=3)
 
     # QR 코드
-    qr_img = create_qr_code("https://hongsoonil02-maker.github.io/rotagal/", qr_size)
+    qr_img = create_qr_code("https://rotagal.kr/", qr_size)
     img.paste(qr_img, (qr_x, qr_y))
 
     # QR 아래 텍스트
@@ -276,7 +276,7 @@ def create_png_banner_vertical():
     qr_y = feature_y + len(features) * 160 + 60
 
     draw_rounded_rect(draw, (qr_x - 30, qr_y - 30, qr_x + qr_size + 30, qr_y + qr_size + 120), 30, fill=WHITE, outline=EMERALD, width=4)
-    qr_img = create_qr_code("https://hongsoonil02-maker.github.io/rotagal/", qr_size)
+    qr_img = create_qr_code("https://rotagal.kr/", qr_size)
     img.paste(qr_img, (qr_x, qr_y))
 
     draw.text((qr_x + 30, qr_y + qr_size + 15), "QR코드를 스캔하여", fill=EMERALD_DARK, font=font_bold_sm)
@@ -415,7 +415,7 @@ def create_pdf_banner():
 
     # QR 코드 이미지 삽입
     qr_img_path = os.path.join(OUTPUT_DIR, 'qr_temp.png')
-    qr_img = create_qr_code("https://hongsoonil02-maker.github.io/rotagal/", 400)
+    qr_img = create_qr_code("https://rotagal.kr/", 400)
     qr_img.save(qr_img_path, 'PNG')
     c.drawImage(qr_img_path, qr_x, qr_y, width=qr_size, height=qr_size)
 

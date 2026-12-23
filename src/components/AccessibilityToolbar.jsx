@@ -24,7 +24,7 @@ export default function AccessibilityToolbar({ lang = 'ko', t }) {
     speechReading: "🔊 음성 낭독 중 (클릭 시 중지)",
     speechStop: "음성 멈춤",
     reset: "설정 초기화",
-    speechSummary: "로타갈 백신 공식 홈페이지입니다. 유럽 파마갈 바이오 직수입, 임신우 1회 원샷 접종으로 송아지 로타, 코로나, 대장균 설사병 3종을 동시 예방합니다. EU GMP 인증 제품으로 1회 19,800원입니다."
+    speechSummary: "로타갈 백신 공식 홈페이지입니다. 유럽 파마갈 바이오 직수입, 임신우 1회 원샷 접종으로 송아지 로타, 코로나, 대장균 설사병 3종을 동시 예방합니다. EU GMP 인증 제품으로 1두분 20,000원(5두분 병당 100,000원)입니다."
   };
 
   const getSavedA11y = () => {
