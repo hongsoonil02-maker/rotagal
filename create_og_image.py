@@ -11,7 +11,10 @@ draw = ImageDraw.Draw(img)
 font_paths = [
     'C:/Windows/Fonts/malgunbd.ttf',  # Malgun Gothic Bold
     'C:/Windows/Fonts/malgun.ttf',    # Malgun Gothic
+    '/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.ttf',  # Noto Sans CJK KR (Linux)
 ]
+
+BOLD_STROKE = 1
 
 def get_font(size, bold=True):
     for fp in font_paths:
@@ -20,7 +23,19 @@ def get_font(size, bold=True):
                 return ImageFont.truetype(fp, size)
             elif not bold and 'bd' not in fp.lower():
                 return ImageFont.truetype(fp, size)
+            elif os.path.basename(fp).startswith('NotoSansCJKkr'):
+                return ImageFont.truetype(fp, size)
     return ImageFont.load_default()
+
+_orig_text = ImageDraw.ImageDraw.text
+
+def _text(self, xy, text, fill=None, font=None, anchor=None, *a, **kw):
+    if 'stroke_width' not in kw and font is not None and getattr(font, 'path', '').find('NotoSansCJKkr') >= 0:
+        kw['stroke_width'] = BOLD_STROKE
+        kw['stroke_fill'] = fill
+    return _orig_text(self, xy, text, fill=fill, font=font, anchor=anchor, *a, **kw)
+
+ImageDraw.ImageDraw.text = _text
 
 font_header_tag = get_font(26, bold=True)
 font_hero_big = get_font(52, bold=True)
@@ -89,12 +104,12 @@ draw.text((card_center_x, 395), '접종백신', fill='#063826', font=font_card_m
 # 5) 가격 알약 버튼 (Centered)
 pill_left, pill_right = card_left + 30, card_right - 30
 draw.rounded_rectangle([(pill_left, 445), (pill_right, 505)], radius=14, fill='#063826')
-draw.text((card_center_x, 475), '1회 19,800원', fill='#FFE600', font=font_price, anchor='mm')
+draw.text((card_center_x, 475), '1두분 20,000원', fill='#FFE600', font=font_price, anchor='mm')
 
 # 5. Bottom Call-To-Action Footer Bar
 draw.rectangle([(0, 550), (width, height)], fill='#1E293B')
 draw.text((40, 570), '(주)한국아그로 공식 브랜드 홈페이지', fill='#FFFFFF', font=get_font(26, bold=True))
-draw.text((720, 572), 'hongsoonil02-maker.github.io/rotagal/', fill='#38BDF8', font=get_font(22, bold=True))
+draw.text((860, 572), 'rotagal.kr', fill='#38BDF8', font=get_font(22, bold=True))
 
 # Save
 output_path = os.path.join('public', 'rotagal_og_new.jpg')

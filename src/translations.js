@@ -20,7 +20,7 @@ export const translations = {
       sub: "유럽 기준 어미소 1회 접종으로 송아지 설사병 3종 예방",
       calcBtn: "📅 접종적기 계산기",
       formBtn: "📋 상담신청",
-      consultBtn: "📞 1회 19,800원 문의"
+      consultBtn: "📞 1두분 20,000원 문의"
     },
     vaccineCalc: {
       title: "어미소 로타갈 접종 적기 계산기",
@@ -229,8 +229,8 @@ export const translations = {
           a: "유럽 보비젠(Bovigen Scour) 가이드라인은 분만 전 3주~12주 사이 임신우에게 1회(3mL) 원샷 접종을 권장하여 농가의 노동력을 혁신적으로 줄입니다. 국내 허가 기준은 첫 접종(초임우) 시 분만 6~5주 전 1차, 3~2주 전 2차이며 경산우 재접종은 분만 6~3주 전 1회 접종입니다. 농장 상황별 최적 접종 일정은 본사 고문수의사나 지역 총판과 상담해 주시기 바랍니다."
         },
         {
-          q: "1회 접종 비용(19,800원)의 경제적 이점은 어느 정도인가요?",
-          a: "기존 타사 백신은 2회 접종으로 두당 3만 원 이상의 비용과 2배의 보정 인건비가 소요됩니다. 로타갈은 1회 19,800원으로 두당 1만 원 이상의 약값 절감 효과가 있으며, 100두 규모 농가 기준 연간 100만 원 이상의 직간접 비용을 절감할 수 있습니다."
+          q: "1두분 20,000원(5두분 병당 100,000원)의 경제적 이점은 어느 정도인가요?",
+          a: "기존 타사 백신은 2회 접종으로 두당 3만 원 이상의 비용과 2배의 보정 인건비가 소요됩니다. 로타갈은 1두분 20,000원(5두분 병당 100,000원)으로 두당 1만 원 이상의 약값 절감 효과가 있으며, 100두 규모 농가 기준 연간 100만 원 이상의 직간접 비용을 절감할 수 있습니다."
         },
         {
           q: "국내 발생 82%를 차지하는 G6P5 혈청형에도 효과가 있나요?",
@@ -264,13 +264,13 @@ export const translations = {
       thTel: "전화번호",
       thPhone: "휴대전화",
       distributors: [
-        { region: '경기도', name: '바이오인사이드(주)', rep: '주정형', tel: '031-353-3166', phone: '010-5318-3285' },
+        { region: '경기도 · 인천광역시', name: '바이오인사이드(주)', rep: '주정형', tel: '031-353-3166', phone: '010-5318-3285' },
         { region: '강원도', name: '(주)일성', rep: '강우현', tel: '033-256-3319', phone: '010-5366-9172' },
         { region: '충청북도', name: '(주)삼원팜텍', rep: '김한호', tel: '043-733-7277', phone: '010-5407-0499' },
         { region: '충청남도 (북부)', name: '(주)천성가축약품', rep: '전두현', tel: '041-588-7016', phone: '010-6420-7016' },
         { region: '충청남도 (남부)', name: '(주)우리동물약품', rep: '양원철', tel: '041-642-9986', phone: '010-5578-9760' },
         { region: '경상북도', name: '(주)대경', rep: '황상룡', tel: '054-481-9941', phone: '010-3506-3040' },
-        { region: '경상남도', name: '(주)경남수의약품', rep: '최재영', tel: '055-757-4001', phone: '010-5270-6498' },
+        { region: '울산광역시 · 경상남도', name: '(주)경남수의약품', rep: '이승현 과장', tel: '055-757-4001', phone: '010-2593-7907' },
         { region: '전라도', name: '(주)올루션', rep: '이철호', tel: '054-532-9936', phone: '010-9389-9936' },
         { region: '제주도', name: '(주)대경', rep: '황상룡', tel: '054-481-9941', phone: '010-3506-3040' }
       ]
@@ -375,7 +375,7 @@ export const translations = {
       speechReading: "🔊 음성 낭독 중 (클릭 시 중지)",
       speechStop: "음성 멈춤",
       reset: "설정 초기화",
-      speechSummary: "로타갈 백신 공식 홈페이지입니다. 유럽 파마갈 바이오 직수입, 임신우 1회 원샷 접종으로 송아지 로타, 코로나, 대장균 설사병 3종을 동시 예방합니다. EU GMP 인증 제품으로 1회 19,800원입니다. 상담 문의는 010-5407-5708로 연락 주시기 바랍니다."
+      speechSummary: "로타갈 백신 공식 홈페이지입니다. 유럽 파마갈 바이오 직수입, 임신우 1회 원샷 접종으로 송아지 로타, 코로나, 대장균 설사병 3종을 동시 예방합니다. EU GMP 인증 제품으로 1두분 20,000원(5두분 병당 100,000원)입니다. 상담 문의는 010-5407-5708로 연락 주시기 바랍니다."
     }
   },
   en: {
@@ -609,7 +609,7 @@ export const translations = {
         },
         {
           q: "What is the cost saving compared to conventional vaccines?",
-          a: "Conventional two-dose vaccines often cost over 30,000 KRW per head plus double restraint labor. Rotagal costs 19,800 KRW per dose, saving over 10,000 KRW per head in medicine expenses alone."
+          a: "Conventional two-dose vaccines often cost over 30,000 KRW per head plus double restraint labor. Rotagal costs 20,000 KRW per dose (100,000 KRW per 5-dose bottle), saving over 10,000 KRW per head in medicine expenses alone."
         },
         {
           q: "Does it effectively protect against the G6P5 serotype?",
@@ -643,13 +643,13 @@ export const translations = {
       thTel: "Tel Number",
       thPhone: "Mobile Phone",
       distributors: [
-        { region: 'Gyeonggi-do', name: 'Bio Inside Co., Ltd.', rep: 'Joo Jung-hyung', tel: '031-353-3166', phone: '010-5318-3285' },
+        { region: 'Gyeonggi-do · Incheon', name: 'Bio Inside Co., Ltd.', rep: 'Joo Jung-hyung', tel: '031-353-3166', phone: '010-5318-3285' },
         { region: 'Gangwon-do', name: 'Ilseong Co., Ltd.', rep: 'Kang Woo-hyun', tel: '033-256-3319', phone: '010-5366-9172' },
         { region: 'Chungcheongbuk-do', name: 'Samwon PharmTech Co., Ltd.', rep: 'Kim Han-ho', tel: '043-733-7277', phone: '010-5407-0499' },
         { region: 'Chungcheongnam-do (North)', name: 'Cheonseong Veterinary Co., Ltd.', rep: 'Jeon Doo-hyun', tel: '041-588-7016', phone: '010-6420-7016' },
         { region: 'Chungcheongnam-do (South)', name: 'Woori Animal Pharm Co., Ltd.', rep: 'Yang Won-cheol', tel: '041-642-9986', phone: '010-5578-9760' },
         { region: 'Gyeongsangbuk-do', name: 'Daekyung Co., Ltd.', rep: 'Hwang Sang-ryong', tel: '054-481-9941', phone: '010-3506-3040' },
-        { region: 'Gyeongsangnam-do', name: 'Gyeongnam Vet Pharm Co., Ltd.', rep: 'Choi Jae-young', tel: '055-757-4001', phone: '010-5270-6498' },
+        { region: 'Ulsan · Gyeongsangnam-do', name: 'Gyeongnam Vet Pharm Co., Ltd.', rep: 'Lee Seung-hyeon (Manager)', tel: '055-757-4001', phone: '010-2593-7907' },
         { region: 'Jeolla-do', name: 'Allution Co., Ltd.', rep: 'Lee Cheol-ho', tel: '054-532-9936', phone: '010-9389-9936' },
         { region: 'Jeju-do', name: 'Daekyung Co., Ltd.', rep: 'Hwang Sang-ryong', tel: '054-481-9941', phone: '010-3506-3040' }
       ]
@@ -988,7 +988,7 @@ export const translations = {
         },
         {
           q: "Aká je ekonomická úspora oproti bežným vakcínam?",
-          a: "Bežné dvojdávkové vakcíny stoja viac ako 30 000 KRW na kus a vyžadujú dvojnásobnú fixáciu zvierat. Rotagal pri cene 19 800 KRW prináša priamu úsporu na liekoch viac ako 10 000 KRW na dobytča."
+          a: "Bežné dvojdávkové vakcíny stoja viac ako 30 000 KRW na kus a vyžadujú dvojnásobnú fixáciu zvierat. Rotagal pri cene 20 000 KRW za dávku (100 000 KRW za fľašu na 5 dávok) prináša priamu úsporu na liekoch viac ako 10 000 KRW na dobytča."
         },
         {
           q: "Chráni účinne aj proti sérotypu G6P5?",
@@ -1022,13 +1022,13 @@ export const translations = {
       thTel: "Tel. číslo",
       thPhone: "Mobilné číslo",
       distributors: [
-        { region: 'Gyeonggi-do', name: 'Bio Inside Co., Ltd.', rep: 'Joo Jung-hyung', tel: '031-353-3166', phone: '010-5318-3285' },
+        { region: 'Gyeonggi-do · Incheon', name: 'Bio Inside Co., Ltd.', rep: 'Joo Jung-hyung', tel: '031-353-3166', phone: '010-5318-3285' },
         { region: 'Gangwon-do', name: 'Ilseong Co., Ltd.', rep: 'Kang Woo-hyun', tel: '033-256-3319', phone: '010-5366-9172' },
         { region: 'Chungcheongbuk-do', name: 'Samwon PharmTech Co., Ltd.', rep: 'Kim Han-ho', tel: '043-733-7277', phone: '010-5407-0499' },
         { region: 'Chungcheongnam-do (Sever)', name: 'Cheonseong Veterinary Co., Ltd.', rep: 'Jeon Doo-hyun', tel: '041-588-7016', phone: '010-6420-7016' },
         { region: 'Chungcheongnam-do (Juh)', name: 'Woori Animal Pharm Co., Ltd.', rep: 'Yang Won-cheol', tel: '041-642-9986', phone: '010-5578-9760' },
         { region: 'Gyeongsangbuk-do', name: 'Daekyung Co., Ltd.', rep: 'Hwang Sang-ryong', tel: '054-481-9941', phone: '010-3506-3040' },
-        { region: 'Gyeongsangnam-do', name: 'Gyeongnam Vet Pharm Co., Ltd.', rep: 'Choi Jae-young', tel: '055-757-4001', phone: '010-5270-6498' },
+        { region: 'Ulsan · Gyeongsangnam-do', name: 'Gyeongnam Vet Pharm Co., Ltd.', rep: 'Lee Seung-hyeon (Manager)', tel: '055-757-4001', phone: '010-2593-7907' },
         { region: 'Jeolla-do', name: 'Allution Co., Ltd.', rep: 'Lee Cheol-ho', tel: '054-532-9936', phone: '010-9389-9936' },
         { region: 'Jeju-do', name: 'Daekyung Co., Ltd.', rep: 'Hwang Sang-ryong', tel: '054-481-9941', phone: '010-3506-3040' }
       ]
@@ -1367,7 +1367,7 @@ export const translations = {
         },
         {
           q: "Яка фінансова вигода порівняно зі звичайними вакцинами?",
-          a: "Звичайні 2-дозові вакцини коштують понад 30 000 вон на голову плюс подвійні витрати праці на фіксацію тварини. Ротагал за ціною 19 800 вон заощаджує понад 10 000 вон на кожній тільній корові."
+          a: "Звичайні 2-дозові вакцини коштують понад 30 000 вон на голову плюс подвійні витрати праці на фіксацію тварини. Ротагал за ціною 20 000 вон за дозу (100 000 вон за флакон на 5 доз) заощаджує понад 10 000 вон на кожній тільній корові."
         },
         {
           q: "Чи ефективна вакцина проти поширеного серотипу G6P5?",
@@ -1401,13 +1401,13 @@ export const translations = {
       thTel: "Телефон",
       thPhone: "Мобільний",
       distributors: [
-        { region: 'Gyeonggi-do', name: 'Bio Inside Co., Ltd.', rep: 'Joo Jung-hyung', tel: '031-353-3166', phone: '010-5318-3285' },
+        { region: 'Gyeonggi-do · Incheon', name: 'Bio Inside Co., Ltd.', rep: 'Joo Jung-hyung', tel: '031-353-3166', phone: '010-5318-3285' },
         { region: 'Gangwon-do', name: 'Ilseong Co., Ltd.', rep: 'Kang Woo-hyun', tel: '033-256-3319', phone: '010-5366-9172' },
         { region: 'Chungcheongbuk-do', name: 'Samwon PharmTech Co., Ltd.', rep: 'Kim Han-ho', tel: '043-733-7277', phone: '010-5407-0499' },
         { region: 'Chungcheongnam-do (Північ)', name: 'Cheonseong Veterinary Co., Ltd.', rep: 'Jeon Doo-hyun', tel: '041-588-7016', phone: '010-6420-7016' },
         { region: 'Chungcheongnam-do (Південь)', name: 'Woori Animal Pharm Co., Ltd.', rep: 'Yang Won-cheol', tel: '041-642-9986', phone: '010-5578-9760' },
         { region: 'Gyeongsangbuk-do', name: 'Daekyung Co., Ltd.', rep: 'Hwang Sang-ryong', tel: '054-481-9941', phone: '010-3506-3040' },
-        { region: 'Gyeongsangnam-do', name: 'Gyeongnam Vet Pharm Co., Ltd.', rep: 'Choi Jae-young', tel: '055-757-4001', phone: '010-5270-6498' },
+        { region: 'Ulsan · Gyeongsangnam-do', name: 'Gyeongnam Vet Pharm Co., Ltd.', rep: 'Lee Seung-hyeon (Manager)', tel: '055-757-4001', phone: '010-2593-7907' },
         { region: 'Jeolla-do', name: 'Allution Co., Ltd.', rep: 'Lee Cheol-ho', tel: '054-532-9936', phone: '010-9389-9936' },
         { region: 'Jeju-do', name: 'Daekyung Co., Ltd.', rep: 'Hwang Sang-ryong', tel: '054-481-9941', phone: '010-3506-3040' }
       ]

@@ -186,7 +186,7 @@ def create_banner():
     )
     
     # QR 코드
-    qr_img = create_qr("https://hongsoonil02-maker.github.io/rotagal/", qr_size)
+    qr_img = create_qr("https://rotagal.kr/", qr_size)
     img.paste(qr_img, (qr_x, qr_y))
     
     # QR 라벨
