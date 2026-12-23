@@ -14,6 +14,9 @@ const CHAT_API_URL = import.meta.env.VITE_CHAT_API_URL
   || 'https://vetacol.hongsoonil02.workers.dev/api/chat';
 
 const getInitialLang = () => {
+  // 0. 서버 렌더링(빌드 시 프리렌더)에서는 기본 한국어로 렌더한다. (브라우저에서는 아래 순서대로 언어를 감지)
+  if (typeof window === 'undefined') return 'ko';
+
   // 1. URL Query Parameter (?lang=en | ?lang=sk | ?lang=uk | ?lang=ua | ?lang=ko)
   if (typeof window !== 'undefined') {
     try {
@@ -309,14 +312,14 @@ export default function RotagalLanding() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16 sm:h-20 gap-3 sm:gap-4">
             {/* Brand Logo & Title Group */}
-            <a href="#" className="flex items-center gap-2.5 sm:gap-3 group py-1 shrink-0">
+            <a href="#" className="flex items-center gap-2.5 sm:gap-3 group py-1 min-w-0 flex-1 lg:flex-initial">
               <div className="bg-white px-2 py-1 rounded-xl shadow-xs border border-emerald-200 group-hover:border-emerald-400 transition-all shrink-0 flex items-center">
                 <img src="./pharmagal_logo.jpg" alt="Pharmagal Bio Logo" className="h-6 sm:h-7 w-auto object-contain" />
               </div>
-              <div className="flex flex-col justify-center items-start text-left shrink-0">
-                <div className="flex items-center gap-1.5">
-                  <span className="text-xl sm:text-2xl font-black text-gray-950 tracking-tight leading-none group-hover:text-emerald-700 transition-colors">{t.header?.brandKo || '로타갈'}</span>
-                  <span className="text-base sm:text-lg font-extrabold text-emerald-700 tracking-tight leading-none">{t.header?.brandEn || 'Rotagal'}</span>
+              <div className="flex flex-col justify-center items-start text-left min-w-0">
+                <div className="flex items-center gap-1.5 min-w-0">
+                  <span className="text-xl sm:text-2xl font-black text-gray-950 tracking-tight leading-none group-hover:text-emerald-700 transition-colors shrink-0">{t.header?.brandKo || '로타갈'}</span>
+                  <span className={`text-base sm:text-lg font-extrabold text-emerald-700 tracking-tight leading-none min-w-0 truncate ${lang === 'ko' ? '' : 'hidden sm:inline'}`}>{t.header?.brandEn || 'Rotagal'}</span>
                 </div>
                 <div className="flex justify-start mt-1">
                   <span className="text-[10px] font-black bg-gradient-to-r from-emerald-100 to-amber-100 text-emerald-900 px-2 py-0.5 rounded-full border border-emerald-300 shadow-2xs leading-none">{t.header?.badge || 'EU GMP 공식인증'}</span>
@@ -472,9 +475,7 @@ export default function RotagalLanding() {
             <img src="./eu_gmp_logo.svg" alt="EU GMP 인증 로고" className="h-8 sm:h-16 w-auto max-w-[40%] object-contain" />
           </div>
           <p className="text-base sm:text-xl lg:text-2xl font-bold text-gray-800 mb-8 sm:mb-10 max-w-4xl mx-auto leading-relaxed break-keep text-balance">
-            <span className="inline-block">송아지 설사병 위험을 낮추고</span>{' '}
-            <span className="inline-block">농가 운영 부담을 줄여주는</span>{' '}
-            <span className="inline-block">3종 혼합 예방 백신입니다.</span>
+            {t.hero.subtitle}
           </p>
           <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 max-w-md sm:max-w-none mx-auto">
             <a href="#inquiry" className="w-full sm:w-auto bg-emerald-700 hover:bg-emerald-800 text-white px-8 py-4 rounded-full font-black text-base sm:text-xl transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 flex items-center justify-center gap-2 break-keep">
@@ -504,8 +505,7 @@ export default function RotagalLanding() {
             <div className="bg-white/90 border border-emerald-200 rounded-2xl px-4 py-3 shadow-sm text-center">
               <div className="text-xs font-black text-emerald-700 mb-1">{t.hero.proof2Label}</div>
               <div className="text-sm sm:text-base font-bold text-gray-900 break-keep">
-                <span className="inline-block whitespace-nowrap">유럽 기준</span>{' '}
-                <span className="inline-block whitespace-nowrap">임신우 1회 원샷 접종</span>
+                {t.hero.proof2Value}
               </div>
             </div>
             <div className="bg-white/90 border border-emerald-200 rounded-2xl px-4 py-3 shadow-sm text-center">
@@ -1096,7 +1096,7 @@ export default function RotagalLanding() {
                 <span>{t.footer.col1Title}</span>
               </div>
               <p><strong className="text-emerald-300">{t.footer.address.split(':')[0]}:</strong> {t.footer.address.split(':')[1] || t.footer.address}</p>
-              <p><strong className="text-emerald-300">TEL:</strong> {lang === 'ko' ? '02-6949-5706' : '+82-2-6949-5706'} | <strong className="text-emerald-300">Mobile:</strong> {mainPhoneDisplay}</p>
+              <p><strong className="text-emerald-300">TEL:</strong> {lang === 'ko' ? '02-6949-5708' : '+82-2-6949-5708'} | <strong className="text-emerald-300">Mobile:</strong> {mainPhoneDisplay}</p>
               <p><strong className="text-emerald-300">Email:</strong> name_hyosun@naver.com | <strong className="text-emerald-300">Web:</strong> <a href="https://www.agrokorea.net" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">www.agrokorea.net</a></p>
               <p className="text-emerald-400 font-bold pt-1">{t.footer.col1Sub}</p>
             </div>

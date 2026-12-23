@@ -18,54 +18,135 @@
   <!-- Additional Open Graph Tags for richer sharing -->
   <meta property="og:image:alt" content="로타갈 백신 제품 이미지" />
   <meta property="og:updated_time" content="2026-07-07T00:00:00Z" />
-  <meta name="robots" content="index,follow" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
   <link rel="canonical" href="https://rotagal.kr/" />
 
   <!-- Structured Data (JSON-LD) for Product & FAQ E-E-A-T -->
   <script id="geo-dynamic-schema" type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Product",
-        "@id": "https://rotagal.kr/#product",
-        "name": "로타갈(ROTAGAL) 백신",
-        "image": "https://rotagal.kr/rotagal_og_new.jpg",
-        "description": "유럽 파마갈(Pharmagal)사 직수입 프리미엄 송아지 설사병 예방 백신. 임신우 분만 전 단 1회(원샷 3ml 근육주사) 접종으로 소 로타바이러스, 코로나바이러스, 대장균(K99) 3종 복합 예방.",
-        "brand": {
-          "@type": "Brand",
-          "name": "ROTAGAL (로타갈)"
-        },
-        "manufacturer": {
-          "@type": "Organization",
-          "@id": "https://www.agrokorea.net/#organization",
-          "name": "(주)한국아그로",
-          "url": "https://www.agrokorea.net/"
-        },
-        "offers": {
-          "@type": "Offer",
-          "url": "https://rotagal.kr/",
-          "priceCurrency": "KRW",
-          "price": "19800",
-          "availability": "https://schema.org/InStock"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.agrokorea.net/#organization",
+      "name": "(주)한국아그로",
+      "url": "https://www.agrokorea.net/",
+      "telephone": "+82-2-6949-5708",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "큰우물로 75 성지빌딩 1506호",
+        "addressLocality": "마포구",
+        "addressRegion": "서울특별시",
+        "postalCode": "04158",
+        "addressCountry": "KR"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://rotagal.kr/#product",
+      "name": "로타갈(ROTAGAL) 백신",
+      "alternateName": "Rotagal",
+      "image": [
+        "https://rotagal.kr/rotagal_og_new.jpg"
+      ],
+      "description": "유럽 파마갈(Pharmagal)사 직수입 프리미엄 송아지 설사병 예방 백신. 임신우 분만 전 단 1회(원샷 3ml 근육주사) 접종으로 소 로타바이러스, 코로나바이러스, 대장균(K99) 3종 복합 예방.",
+      "brand": {
+        "@type": "Brand",
+        "name": "ROTAGAL (로타갈)"
+      },
+      "category": "동물용 의약품 > 가축 백신",
+      "manufacturer": {
+        "@type": "Organization",
+        "name": "Pharmagal Bio, s.r.o.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "SK"
         }
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://rotagal.kr/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "로타갈(ROTAGAL) 백신의 접종 대상과 시기는 어떻게 되나요?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "임신우(어미소)의 분만 예정일 12주~3주 전에 단 1회(3ml 근육주사) 원샷 접종합니다. 어미소에서 생성된 고역가 항체가 분만 후 초유를 통해 신생 송아지에게 전달되어 로타바이러스, 코로나바이러스, 대장균(K99) 설사를 예방합니다."
-            }
+      "isRelatedTo": {
+        "@id": "https://www.agrokorea.net/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://rotagal.kr/#inquiry",
+        "priceCurrency": "KRW",
+        "price": "19800",
+        "availability": "https://schema.org/InStoreOnly",
+        "seller": {
+          "@id": "https://www.agrokorea.net/#organization"
+        }
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "동물용의약품 허가번호",
+          "value": "제 362-2호"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "접종 방법",
+          "value": "어미소 1두분 3mL 근육 접종 (원샷)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "제조소 승인번호",
+          "value": "SK 82024 (EU GMP)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "판매 방식",
+          "value": "온라인 판매 없음 · 전국 도별 총판 공급"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://rotagal.kr/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "어미소(임신우)에게 왜 분만 전에 접종하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "갓 태어난 송아지는 면역계가 미숙하여 스스로 항체를 만들지 못합니다. 분만 전 어미 소에게 로타갈을 접종하면 어미 체내에서 강력한 IgG 항체가 생성되어 초유로 고농축 전달됩니다. 송아지가 태어나서 이 초유를 먹음으로써 즉각적이고 강력한 장관 방어벽이 형성되어 설사병과 폐사를 원천 차단합니다."
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "Question",
+          "name": "유럽 원샷(1회) 접종과 국내 허가 기준의 차이는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "유럽 보비젠(Bovigen Scour) 가이드라인은 분만 전 3주~12주 사이 임신우에게 1회(3mL) 원샷 접종을 권장하여 농가의 노동력을 혁신적으로 줄입니다. 국내 허가 기준은 첫 접종(초임우) 시 분만 6~5주 전 1차, 3~2주 전 2차이며 경산우 재접종은 분만 6~3주 전 1회 접종입니다. 농장 상황별 최적 접종 일정은 본사 고문수의사나 지역 총판과 상담해 주시기 바랍니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1회 접종 비용(19,800원)의 경제적 이점은 어느 정도인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "기존 타사 백신은 2회 접종으로 두당 3만 원 이상의 비용과 2배의 보정 인건비가 소요됩니다. 로타갈은 1회 19,800원으로 두당 1만 원 이상의 약값 절감 효과가 있으며, 100두 규모 농가 기준 연간 100만 원 이상의 직간접 비용을 절감할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "국내 발생 82%를 차지하는 G6P5 혈청형에도 효과가 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 로타갈은 국내 분리 우세 균주를 기반으로 경상국립대학교 수의과대학에서 임상시험을 완료하여 안전성과 방어효과가 입증되었습니다. 또한 프랑스 SEPPIC사의 프리미엄 특수 부형제(Montanide ISA 206)를 사용하여 체내 고역가 항체를 오랜 기간 안정적으로 유지시킵니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "제품 주문과 배송은 어떻게 진행되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "전국 각 도별 전담 총판을 통해 2~8℃ 정온 콜드체인 시스템으로 신속하게 배송됩니다. 웹사이트 하단의 상담 신청 폼을 작성하시거나 가까운 도별 총판 또는 본사(010-5407-5708)로 전화 주시면 즉시 연결해 드립니다."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <!-- Open Graph / KakaoTalk / Facebook / Naver Blog -->
@@ -86,22 +167,6 @@
   <meta name="twitter:description"
     content="★한우농가 약값 절감★ 어미소 1회 접종으로 로타·코로나·대장균 3종 동시 예방! 1회 19,800원 명품 백신 로타갈 공식 홈페이지" />
   <meta name="twitter:image" content="https://rotagal.kr/rotagal_og_new.jpg?v=20260723_v2" />
-  <script id="geo-weekly-ld" type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "송아지 로타바이러스 예방백신 접종시기의 정확한 접종 시기와 용량은?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "임신우 분만 예정일 12주~3주 전에 어미소에게 3ml를 단 1회 근육주사(원샷 접종)하며, 분만 후 6시간 이내에 초유를 급여하여 로타·코로나·대장균 K99 설사를 예방합니다."
-      }
-    }
-  ]
-}
-</script>
 </head>
 
 <body>
