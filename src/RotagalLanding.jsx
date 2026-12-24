@@ -8,6 +8,9 @@ import AccessibilityToolbar from './components/AccessibilityToolbar';
 
 const LANGS = ['ko', 'en', 'sk', 'uk'];
 
+// 한 셀에 여러 총판·연락처를 병기한 항목을 줄 단위로 나눈다. (예: 충청남도 '(주)천성가축약품 · (주)삼원팜텍')
+const splitMulti = (value, separator) => String(value).split(separator).map((v) => v.trim()).filter(Boolean);
+
 const FORM_ENDPOINT = import.meta.env.VITE_FORM_ENDPOINT || '';
 
 const CHAT_API_URL = import.meta.env.VITE_CHAT_API_URL
@@ -953,12 +956,24 @@ export default function RotagalLanding() {
                 </thead>
                 <tbody className="divide-y-2 divide-gray-200">
                   {t.contact.distributors.map((item, idx) => (
-                    <tr key={idx} className="hover:bg-emerald-50/70 transition-colors">
-                      <td className="py-4 px-6 font-extrabold text-emerald-800 text-base sm:text-lg whitespace-nowrap">{item.region}</td>
-                      <td className="py-4 px-6 font-black text-gray-950 text-base sm:text-lg whitespace-nowrap">{item.name}</td>
-                      <td className="py-4 px-6 font-bold text-gray-800 text-base sm:text-lg whitespace-nowrap">{item.rep}</td>
-                      <td className="py-4 px-6 whitespace-nowrap"><a href={`tel:${item.tel}`} className="font-bold text-gray-800 hover:text-emerald-700 text-base sm:text-lg">{item.tel}</a></td>
-                      <td className="py-4 px-6 whitespace-nowrap"><a href={`tel:${item.phone}`} className="font-black text-emerald-800 hover:text-emerald-950 text-base sm:text-lg underline decoration-emerald-400 underline-offset-4">{item.phone}</a></td>
+                    <tr key={idx} className="hover:bg-emerald-50/70 transition-colors align-middle">
+                      <td className="py-4 px-6 font-extrabold text-emerald-800 text-base sm:text-lg whitespace-nowrap align-middle">{item.region}</td>
+                      <td className="py-4 px-6 font-black text-gray-950 text-base sm:text-lg whitespace-nowrap align-middle">
+                        {splitMulti(item.name, ' · ').map((line, i) => <div key={i}>{line}</div>)}
+                      </td>
+                      <td className="py-4 px-6 font-bold text-gray-800 text-base sm:text-lg whitespace-nowrap align-middle">
+                        {splitMulti(item.rep, ' · ').map((line, i) => <div key={i}>{line}</div>)}
+                      </td>
+                      <td className="py-4 px-6 whitespace-nowrap align-middle">
+                        {splitMulti(item.tel, ' / ').map((line, i) => (
+                          <div key={i}><a href={`tel:${line}`} className="font-bold text-gray-800 hover:text-emerald-700 text-base sm:text-lg">{line}</a></div>
+                        ))}
+                      </td>
+                      <td className="py-4 px-6 whitespace-nowrap align-middle">
+                        {splitMulti(item.phone, ' / ').map((line, i) => (
+                          <div key={i}><a href={`tel:${line}`} className="font-black text-emerald-800 hover:text-emerald-950 text-base sm:text-lg underline decoration-emerald-400 underline-offset-4">{line}</a></div>
+                        ))}
+                      </td>
                     </tr>
                   ))}
                 </tbody>
