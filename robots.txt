@@ -35,4 +35,9 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
+# ---- 내부 배포용 인쇄·배너 템플릿 (검색 색인 제외) ----
+Disallow: /dm/
+Disallow: /ad_banner/
+Disallow: /rotagal_infographic.html
+
 Sitemap: https://rotagal.kr/sitemap.xml
