@@ -636,7 +636,7 @@ export default function RotagalLanding() {
                 </p>
               </div>
               <div className="rounded-2xl overflow-hidden border-2 border-gray-200 bg-gray-100 shadow-inner flex items-center justify-center max-h-80">
-                <img src="./exemption_certificate.jpg" alt="국가출하승인검정면제인정서" className="w-full h-auto object-contain hover:scale-105 transition-transform duration-500" />
+                <img src="./exemption_certificate.webp" alt="국가출하승인검정면제인정서" className="w-full h-auto object-contain hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
 
@@ -658,7 +658,7 @@ export default function RotagalLanding() {
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 rounded-2xl overflow-hidden border-2 border-gray-200 bg-gray-100 shadow-inner max-h-[400px]">
                 <div className="relative overflow-hidden group/img h-48 sm:h-64">
-                  <img src="./rotagal_storage.jpg" alt="콜드체인 보관 시스템" className="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-500" />
+                  <img src="./rotagal_storage.webp" alt="콜드체인 보관 시스템" className="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-500" />
                   <div className="absolute bottom-2 left-2 bg-black/75 text-white text-[11px] font-bold px-2 py-1 rounded shadow">{t.qualityShowcase.card2Img1}</div>
                 </div>
                 <div className="relative overflow-hidden group/img h-48 sm:h-64 bg-white flex items-center justify-center p-4">
@@ -685,7 +685,7 @@ export default function RotagalLanding() {
                 </p>
               </div>
               <div className="rounded-2xl overflow-hidden border-2 border-gray-200 bg-gray-100 shadow-inner flex items-center justify-center max-h-80">
-                <img src="./pharmagal_facility_1.jpg" alt="파마갈 바이오 첨단 연구 설비" className="w-full h-auto object-cover hover:scale-105 transition-transform duration-500" />
+                <img src="./pharmagal_facility_1.webp" alt="파마갈 바이오 첨단 연구 설비" className="w-full h-auto object-cover hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
 
@@ -707,10 +707,10 @@ export default function RotagalLanding() {
               </div>
               <div className="flex flex-col gap-2 rounded-2xl overflow-hidden border-2 border-gray-200 bg-gray-100 shadow-inner p-3 max-h-80">
                 <div className="relative overflow-hidden flex-1 flex items-center justify-center">
-                  <img src="./montanide_1.png" alt="프랑스 세픽(SEPPIC)사 Montanide 이중 부형제 1" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                  <img src="./montanide_1.webp" alt="프랑스 세픽(SEPPIC)사 Montanide 이중 부형제 1" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="relative overflow-hidden flex-1 flex items-center justify-center">
-                  <img src="./montanide_2.png" alt="프랑스 세픽(SEPPIC)사 Montanide 이중 부형제 2" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                  <img src="./montanide_2.webp" alt="프랑스 세픽(SEPPIC)사 Montanide 이중 부형제 2" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
               </div>
             </div>
@@ -1125,6 +1125,7 @@ export default function RotagalLanding() {
               <p><strong className="text-emerald-300">{t.footer.mfg.split(':')[0]}:</strong> {t.footer.mfg.split(':')[1] || t.footer.mfg}</p>
               <p><strong className="text-emerald-300">{t.footer.imp.split(':')[0]}:</strong> {t.footer.imp.split(':')[1] || t.footer.imp}</p>
               <p><strong className="text-emerald-300">{t.footer.reg.split(':')[0]}:</strong> {t.footer.reg.split(':')[1] || t.footer.reg}</p>
+              <p className="text-amber-200"><strong className="text-amber-300">{t.footer.sales.split(':')[0]}:</strong> {t.footer.sales.split(':')[1] || t.footer.sales}</p>
             </div>
           </div>
 

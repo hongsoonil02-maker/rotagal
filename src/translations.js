@@ -238,7 +238,7 @@ export const translations = {
         },
         {
           q: "제품 주문과 배송은 어떻게 진행되나요?",
-          a: "전국 각 도별 전담 총판을 통해 2~8℃ 정온 콜드체인 시스템으로 신속하게 배송됩니다. 웹사이트 하단의 상담 신청 폼을 작성하시거나 가까운 도별 총판 또는 본사(010-5407-5708)로 전화 주시면 즉시 연결해 드립니다."
+          a: "전국 각 도별 전담 총판을 통해 2~8℃ 정온 콜드체인 시스템으로 신속하게 배송됩니다. 웹사이트 하단의 상담 신청 폼을 작성하시거나 가까운 도별 총판 또는 본사(010-5407-5708)로 전화 주시면 즉시 연결해 드립니다. 로타갈은 동물용 의약품(백신)으로 온라인 판매를 하지 않으며, 전국 도별 총판을 통해서만 공급됩니다."
         }
       ]
     },
@@ -276,7 +276,7 @@ export const translations = {
     },
     inquiry: {
       advTitle1: "친근한 이웃 수의사",
-      advTitle2: "고문수의사 젬스홍",
+      advTitle2: "고문수의사 제임스 홍",
       advDesc: "학술 문의나 접종 상담이 필요하시면 바로 연결해드립니다",
       advTouch: "터치하시면 바로 전화 연결됩니다",
       formTitle: "빠른 제품 상담 문의",
@@ -312,13 +312,14 @@ export const translations = {
       tagline: "송아지 설사예방 3종 혼합백신",
       badge: "유럽연합(EU) GMP 품질 인증 · 한국 농림축산검역본부 허가",
       col1Title: "(주)한국아그로 | 고문수의사 제임스 홍",
-      address: "주소: 서울특별시 마포구 큰우물로 75 성지빌딩 1506호",
+      address: "주소: 서울특별시 마포구 큰우물로 75 성지빌딩 1506호 (우편번호 04158)",
       tel: "TEL: 02-6949-5708 | Mobile: 010-5407-5708",
       emailWeb: "이메일: name_hyosun@naver.com | 웹사이트:",
       col1Sub: "🚜 한우 농가 전담 수의 기술 자문 및 전국 총판 다이렉트 공급",
       col2Title: "동물용의약품 허가 및 제조원 정보",
       mfg: "제조원: Pharmagal Bio, s.r.o. (슬로바키아, 유럽연합 제조소 승인번호 SK 82024 / 보비젠(Bovigen) 공동 생산 제조소)",
       imp: "수입·판매원: (주)한국아그로 / 동물용의약품 수입품목 허가제품 (국가출하승인검정 면제 승인)",
+      sales: "판매 방식: 온라인 판매 없음 · 전국 도별 총판 공급",
       reg: "허가번호: 동물용의약품 수입품목 허가 제 362-2호",
       name: "품목명: 로타갈 (ROTAGAL) - 소 로타·코로나·대장균성 설사 예방 불활화 혼합백신",
       form: "제형 및 성상: 생물학적제제 / 보관 중 침전물을 형성할 수 있는 백색의 현탁액",
@@ -616,7 +617,7 @@ export const translations = {
         },
         {
           q: "How are products ordered and shipped?",
-          a: "Orders are promptly dispatched through our nationwide authorized distributors under strict 2~8°C cold-chain maintenance. Fill out our online form or call directly for immediate delivery arrangements."
+          a: "Orders are promptly dispatched through our nationwide authorized distributors under strict 2~8°C cold-chain maintenance. Fill out our online form or call directly for immediate delivery arrangements. Rotagal is a veterinary biological product and is not sold online; supply is made only through the regional distributors."
         }
       ]
     },
@@ -690,13 +691,14 @@ export const translations = {
       tagline: "3-in-1 Combination Vaccine for Calf Diarrhea Prevention",
       badge: "EU GMP Quality Certified · Approved by Korean APQA",
       col1Title: "Agrokorea Co., Ltd. | Advising Vet Dr. James Hong",
-      address: "Address: Room 1506, Seongji Bldg, 75 Keunuemul-ro, Mapo-gu, Seoul, Republic of Korea",
+      address: "Address: Room 1506, Seongji Bldg, 75 Keunumul-ro, Mapo-gu, Seoul, Republic of Korea 04158",
       tel: "TEL: 02-6949-5708 | Mobile: 010-5407-5708",
       emailWeb: "Email: name_hyosun@naver.com | Website:",
       col1Sub: "🚜 Dedicated Veterinary Technical Advisory & Direct Regional Distributor Supply",
       col2Title: "Veterinary Drug Registration & Manufacturer Information",
       mfg: "Manufacturer: Pharmagal Bio, s.r.o. (Slovakia, EU Plant Approval No. SK 82024 / Co-production site of Bovigen)",
       imp: "Importer/Distributor: Agrokorea Co., Ltd. / Approved Veterinary Drug Import Product (National Batch Test Exemption)",
+      sales: "Sales: Not sold online · Supplied through regional distributors nationwide",
       reg: "Registration No: Veterinary Drug Import Registration No. 362-2",
       name: "Product Name: ROTAGAL - Inactivated combination vaccine against bovine Rotavirus, Coronavirus, and E. coli diarrhea",
       form: "Form & Appearance: Biological product / White suspension that may form sediment during storage",
@@ -994,7 +996,7 @@ export const translations = {
         },
         {
           q: "Ako prebieha objednávka a doručenie?",
-          a: "Dodávky zabezpečujú naši regionálni distribútori v nepretržitom chladiacom reťazci 2~8°C. Vyplňte formulár na webe alebo kontaktujte priamo distribútora."
+          a: "Dodávky zabezpečujú naši regionálni distribútori v nepretržitom chladiacom reťazci 2~8°C. Vyplňte formulár na webe alebo kontaktujte priamo distribútora. Rotagal je veterinárny biologický liek, ktorý sa nepredáva online; dodáva sa výhradne prostredníctvom regionálnych distribútorov."
         }
       ]
     },
@@ -1068,13 +1070,14 @@ export const translations = {
       tagline: "Kombinovaná vakcína 3-v-1 na prevenciu hnačky teliat",
       badge: "Certifikovaná kvalita EU GMP · Schválené kórejskou APQA",
       col1Title: "Agrokorea Co., Ltd. | Konzultujúci vet. Dr. James Hong",
-      address: "Adresa: Room 1506, Seongji Bldg, 75 Keunuemul-ro, Mapo-gu, Soul, Kórejská republika",
+      address: "Adresa: Room 1506, Seongji Bldg, 75 Keunumul-ro, Mapo-gu, Soul, Kórejská republika 04158",
       tel: "TEL: 02-6949-5708 | Mobil: 010-5407-5708",
       emailWeb: "E-mail: name_hyosun@naver.com | Webstránka:",
       col1Sub: "🚜 Špecializované veterinárne technické poradenstvo & priame dodávky regionálnym distribútorom",
       col2Title: "Registrácia vet. lieku & informácie o výrobcovi",
       mfg: "Výrobca: Pharmagal Bio, s.r.o. (Slovensko, Schválenie závodu EÚ č. SK 82024 / Spoločný výrobný závod pre Bovigen)",
       imp: "Dovozca/Distribútor: Agrokorea Co., Ltd. / Schválený importovaný vet. liek (Výnimka zo štátneho testovania šarží)",
+      sales: "Predaj: Nepredáva sa online · Dodávky cez regionálnych distribútorov",
       reg: "Registračné č.: Registrácia importu vet. lieku č. 362-2",
       name: "Názov lieku: ROTAGAL - Inaktivovaná kombinovaná vakcína proti hovädziemu rotavírusu, koronavírusu a E. coli hnačke",
       form: "Lieková forma: Biologický liek / Biela suspenzia, ktorá môže počas skladovania tvoriť usadeninu",
@@ -1372,7 +1375,7 @@ export const translations = {
         },
         {
           q: "Як замовити препарат та організувати доставку?",
-          a: "Постачання здійснюється регіональними представниками за суворого дотримання холодового ланцюга 2~8°C. Заповніть онлайн-форму або зателефонуйте для швидкого зв'язку."
+          a: "Постачання здійснюється регіональними представниками за суворого дотримання холодового ланцюга 2~8°C. Заповніть онлайн-форму або зателефонуйте для швидкого зв'язку. Ротагал є ветеринарним біологічним препаратом і не продається онлайн; постачання здійснюється лише через регіональних дистриб'юторів."
         }
       ]
     },
@@ -1446,13 +1449,14 @@ export const translations = {
       tagline: "3-в-1 комбінована вакцина для профілактики діареї телят",
       badge: "Сертифікат якості EU GMP · Затверджено APQA Кореї",
       col1Title: "Agrokorea Co., Ltd. | Консультуючий ветлікар, др. Джеймс Хонг",
-      address: "Адреса: Room 1506, Seongji Bldg, 75 Keunuemul-ro, Mapo-gu, Сеул, Республіка Корея",
+      address: "Адреса: Room 1506, Seongji Bldg, 75 Keunumul-ro, Mapo-gu, Сеул, Республіка Корея 04158",
       tel: "ТЕЛ: 02-6949-5708 | Моб: 010-5407-5708",
       emailWeb: "E-mail: name_hyosun@naver.com | Вебсайт:",
       col1Sub: "🚜 Спеціалізований ветеринарно-технічний супровід та прямі поставки дистриб'юторам",
       col2Title: "Реєстрація ветпрепарату та інформація про виробника",
       mfg: "Виробник: Pharmagal Bio, s.r.o. (Словаччина, номер затвердження заводу в ЄС: SK 82024 / Спільне виробництво з Bovigen)",
       imp: "Імпортер/Дистриб'ютор: Agrokorea Co., Ltd. / Зареєстрований імпортний ветпрепарат (Звільнення від посерійного контролю)",
+      sales: "Продаж: Онлайн-продаж відсутній · Постачання через регіональних дистриб'юторів",
       reg: "Реєстраційний №: Реєстрація імпорту ветеринарних препаратів № 362-2",
       name: "Назва препарату: РОТАГАЛ (ROTAGAL) — інактивована комбінована вакцина проти ротавірусу, коронавірусу та E. coli ВРХ",
       form: "Форма випуску: Біологічний препарат / Біла суспензія (при зберіганні може утворювати осад)",
